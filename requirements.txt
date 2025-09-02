@@ -1,0 +1,10 @@
+gymnasium[atari,accept-rom-license]
+stable-baselines3[extra]
+torch>=2.2.0
+torchvision>=0.17.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+ale-py
+tqdm>=4.66.0
+rich>=13.7.0
+tensorboard>=2.16.0
